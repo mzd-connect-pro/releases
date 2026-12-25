@@ -4,7 +4,7 @@ Nơi tải các file công khai. Mã nguồn nằm ở repo riêng, không công
 
 | File | Làm gì | Tải |
 |---|---|---|
-| `mzd_tpms_v1.1.4.zip` | Bộ cài đầy đủ màn hình áp suất lốp, cài đè lên gói gốc, cho Mazda CX-5, CMU 74.00.324. **Bản thử, chưa chạy trên xe** | [TPMS v1.1.4](https://github.com/mzd-connect-pro/releases/releases/tag/tpms-v1.1.4) |
+| `mzd_tpms_v1.1.5.zip` | Bộ cài đầy đủ màn hình áp suất lốp, cài đè lên gói gốc, cho Mazda CX-5, CMU 74.00.324. **Bản thử, chưa chạy trên xe** | [TPMS v1.1.5](https://github.com/mzd-connect-pro/releases/releases/tag/tpms-v1.1.5) |
 
 Cách dùng và mã SHA-256 nằm trong trang của từng bản.
 
